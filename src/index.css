@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary-500: #49BBBD; /* this is primary color*/
+  --color-primary-50:  #E6F8F9;
+  --color-primary-100: #CCF1F3;
+  --color-primary-200: #99E3E7;
+  --color-primary-300: #66D5DB;
+  --color-primary-400: #33C7CF;
+  --color-primary-600: #3A9698;
+  --color-primary-700: #2C7173;
+  --color-primary-800: #1D4B4D;
+  --color-primary-900: #0F2627;
+}
+
+
+
+
+
+@layer base
+{
+  body {
+    body {
+  font-family: 'Poppins', sans-serif;
+        }
+  span, a {
+        @apply inline-block;
+    }
+    button, a {
+        @apply cursor-pointer;
+    }          
+  }
+}
